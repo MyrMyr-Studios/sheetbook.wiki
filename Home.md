@@ -1,1 +1,1 @@
-[[Arquitetura de Classe]]
+[[Arquitetura de Classes do Projeto]]
